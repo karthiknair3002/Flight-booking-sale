@@ -1,0 +1,190 @@
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:"Inter",sans-serif;
+background:#0f172a;
+color:white;
+}
+
+/* HEADER */
+.header{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(12px);
+position:sticky;
+top:0;
+}
+
+.logo{font-weight:800;font-size:22px}
+
+.nav a{
+margin-left:25px;
+text-decoration:none;
+color:#ddd;
+position:relative;
+}
+
+.nav a:hover{color:white}
+
+/* FLASH BANNER */
+.flash-banner{
+background:#ff4757;
+text-align:center;
+padding:10px;
+font-weight:600;
+}
+
+/* HERO */
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+padding:80px 50px;
+background:linear-gradient(135deg,#1e3a8a,#2563eb);
+}
+
+.hero h1{font-size:48px}
+
+.cta{
+margin-top:20px;
+padding:14px 25px;
+border:none;
+background:#ff4757;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* BOOKING */
+.booking{
+background:rgba(255,255,255,.1);
+padding:25px;
+border-radius:16px;
+backdrop-filter:blur(12px);
+}
+
+.trip{
+display:flex;
+gap:10px;
+margin-bottom:10px;
+}
+
+.trip span{
+padding:6px 10px;
+border-radius:6px;
+background:rgba(255,255,255,.15);
+cursor:pointer;
+}
+
+.active{background:#ff4757}
+
+.booking input,
+.booking select{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:none;
+border-radius:6px;
+}
+
+.dates{
+display:flex;
+gap:10px;
+}
+
+.search{
+width:100%;
+padding:14px;
+border:none;
+background:#ff4757;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* DEALS */
+.deals{padding:60px 50px}
+
+.deal-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.deal{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:14px;
+position:relative;
+transition:.3s;
+}
+
+.deal:hover{transform:scale(1.05)}
+
+.tag{
+position:absolute;
+top:10px;
+right:10px;
+background:#ff4757;
+padding:4px 8px;
+border-radius:20px;
+font-size:11px;
+}
+
+.hot{background:#ffa502}
+.limited{background:#2ed573}
+
+.deal p{font-size:26px;font-weight:800;margin-top:10px}
+
+/* FEATURES */
+.features{
+padding:60px 50px;
+background:#020617;
+text-align:center;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.feature{
+background:rgba(255,255,255,.08);
+padding:20px;
+border-radius:12px;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+padding:60px 50px;
+text-align:center;
+}
+
+.reviews{
+display:grid;
+gap:20px;
+margin-top:20px;
+}
+
+.review{
+background:rgba(255,255,255,.08);
+padding:20px;
+border-radius:12px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+opacity:.7;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+}

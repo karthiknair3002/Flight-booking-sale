@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SkyJet Flash Campaign</title>
+<title>FlyEasy Flash Sale</title>
 
 <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
@@ -12,116 +12,158 @@
 <body>
 
 <header class="header">
-<div class="logo">SkyJet ✈</div>
+
+<div class="logo">FlyEasy ✈</div>
+
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="hamburger">☰</label>
 
 <nav class="nav">
+<a href="#">Deals</a>
 <a href="#">Flights</a>
-<a href="#">Flash Deals</a>
-<a href="#">Destinations</a>
-<a href="#">Experience</a>
+<a href="#">Hotels</a>
 <a href="#">Support</a>
 </nav>
+
 </header>
 
-<!-- FLASH BANNER -->
-<section class="flash-banner">
-⚡ Flash Sale Ends in 48 Hours — Book Now & Save Big
-</section>
+<input type="checkbox" id="modal-toggle" class="modal-toggle" hidden>
 
-<!-- HERO -->
 <section class="hero">
 
-<div class="hero-left">
-<h1>Global Flash Travel Event</h1>
-<p>Premium airline experience. Massive discounts. Limited seats.</p>
-<button class="cta">Explore Deals</button>
+<h1>50% Off Asia Flights This Week</h1>
+<p>Limited-time flash sale. Prices disappearing fast.</p>
+
+<label class="cta" for="modal-toggle">Book Now</label>
+
+<div class="plane-wrap" aria-hidden="true">
+	<svg width="160" height="40" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+		<path d="M2 20 L40 18 L60 8 L70 6 L80 8 L100 16 L140 14 L158 20 L140 26 L100 24 L80 30 L70 32 L60 30 L40 20 Z" fill="#fff" opacity="0.95"/>
+	</svg>
 </div>
-
-<form class="booking">
-
-<div class="trip">
-<span class="active">Round Trip</span>
-<span>One Way</span>
-<span>Multi City</span>
-</div>
-
-<input placeholder="From City / Airport">
-<input placeholder="To City / Airport">
-
-<div class="dates">
-<input type="date">
-<input type="date">
-</div>
-
-<select>
-<option>1 Passenger • Economy</option>
-<option>Business Class</option>
-</select>
-
-<button class="search">Search Flights</button>
-
-</form>
 
 </section>
 
-<!-- FLASH DEALS -->
-<section class="deals">
-
-<h2>🔥 Flash Routes</h2>
-
-<div class="deal-grid">
-
-<div class="deal">
-<h3>Dubai → Paris</h3>
-<span class="tag">SAVE 40%</span>
-<p>$179</p>
-</div>
-
-<div class="deal">
-<h3>London → Rome</h3>
-<span class="tag hot">HOT</span>
-<p>$149</p>
-</div>
-
-<div class="deal">
-<h3>Singapore → Tokyo</h3>
-<span class="tag limited">LIMITED</span>
-<p>$199</p>
-</div>
-
-</div>
-</section>
-
-<!-- FEATURES -->
 <section class="features">
 
-<h2>Elite Travel Perks</h2>
+<h2>Why FlyEasy?</h2>
 
 <div class="feature-grid">
-<div class="feature">Priority Boarding</div>
-<div class="feature">Luxury Meals</div>
-<div class="feature">Premium Seats</div>
-<div class="feature">Global Lounge Access</div>
+
+<article class="card">
+<h3>✈ Non-Stop Routes</h3>
+<p>Direct flights to major cities without layovers.</p>
+</article>
+
+<article class="card">
+<h3>🍽 Free Meals & Baggage</h3>
+<p>Complimentary meals and generous luggage allowance.</p>
+</article>
+
+<article class="card">
+<h3>🔄 Flexible Changes</h3>
+<p>Modify bookings with minimal fees and stress.</p>
+</article>
+
 </div>
 
 </section>
 
-<!-- TESTIMONIALS -->
-<section class="testimonials">
+<section class="pricing">
 
-<h2>Traveler Reviews</h2>
+<h2>Choose Your Fare</h2>
 
-<div class="reviews">
-<div class="review">“Best airline experience ever.” ⭐⭐⭐⭐⭐</div>
-<div class="review">“Flash sale saved me hundreds!” ⭐⭐⭐⭐⭐</div>
-<div class="review">“Smooth booking and luxury flight.” ⭐⭐⭐⭐⭐</div>
+<div class="pricing-grid">
+
+<article class="plan">
+<h3>Economy Fare</h3>
+<p class="price">$199</p>
+<ul>
+<li>Standard seat</li>
+<li>1 cabin bag</li>
+<li>Basic meal</li>
+</ul>
+<label for="modal-toggle" class="plan-select">Select</label>
+</article>
+
+<article class="plan premium">
+<span class="badge">Recommended</span>
+<h3>Premium Comfort</h3>
+<p class="price">$349</p>
+<ul>
+<li>Extra legroom</li>
+<li>2 checked bags</li>
+<li>Priority boarding</li>
+</ul>
+<label for="modal-toggle" class="plan-select">Select</label>
+</article>
+
 </div>
 
 </section>
 
 <footer>
-© 2026 SkyJet Airlines — Flash Campaign
+
+<div class="footer-grid">
+
+<div>
+<h4>Contact</h4>
+<p>FlyEasy Terminal 3</p>
+<p>+1 800 FLY EASY</p>
+<p>support@flyeasy.com</p>
+</div>
+
+<div>
+<h4>Social</h4>
+<p>Twitter</p>
+<p>Facebook</p>
+<p>Instagram</p>
+</div>
+
+<div>
+<h4>Certified Safe</h4>
+<p>IATA Approved</p>
+<p>Global Safety Rating ★★★★★</p>
+</div>
+
+</div>
+
+<p class="copy">© 2026 FlyEasy Airlines</p>
+
 </footer>
+
+<!-- Modal markup -->
+<div class="modal" aria-hidden="true">
+	<label for="modal-toggle" class="modal-overlay" aria-hidden="true"></label>
+	<div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+		<label for="modal-toggle" class="modal-close" aria-label="Close">✕</label>
+		<h3 id="modal-title">Book Your Flight</h3>
+		<p class="muted">Flash sale — secure your seat now. No JavaScript needed.</p>
+
+		<form class="booking-form" action="#" method="post">
+			<div class="row">
+				<input type="text" name="name" placeholder="Full name" required>
+				<input type="email" name="email" placeholder="Email" required>
+			</div>
+			<div class="row">
+				<input type="text" name="from" placeholder="From (City)" required>
+				<input type="text" name="to" placeholder="To (City)" required>
+			</div>
+			<div class="row">
+				<input type="date" name="date" required>
+				<select name="fare" required>
+					<option value="economy">Economy</option>
+					<option value="premium">Premium</option>
+				</select>
+			</div>
+
+			<div class="actions">
+				<button type="submit" class="button primary">Confirm Booking</button>
+				<label for="modal-toggle" class="button ghost">Cancel</label>
+			</div>
+		</form>
+	</div>
+</div>
 
 </body>
 </html>
